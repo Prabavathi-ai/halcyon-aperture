@@ -6,7 +6,9 @@ const LEVELS = [
   { name: 'Level 3: Deep Pools', light: 40, goal: 10, tolerance: 0.07, eddies: true,
     nodes: [[170, 150], [630, 150], [170, 340], [630, 340]] },
   { name: 'Level 4: Drifting Rigs', light: 45, goal: 10, tolerance: 0.07, eddies: true, drift: true,
-    nodes: [[140, 220], [310, 260], [490, 220], [660, 260]] }
+    nodes: [[140, 220], [310, 260], [490, 220], [660, 260]] },
+  { name: 'Level 5: The Last Light', light: 50, goal: 12, tolerance: 0.065, eddies: true, drift: true, shift: true,
+    nodes: [[130, 170], [400, 150], [670, 170], [260, 320], [540, 320]] }
 ];
 
 function loadLevel(i) {
