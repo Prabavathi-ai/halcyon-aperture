@@ -2,7 +2,9 @@ const LEVELS = [
   { name: 'Level 1: Sheltered Cove', light: 45, goal: 5, tolerance: 0.09, eddies: false,
     nodes: [[260, 260], [540, 260]] },
   { name: 'Level 2: Moon-Tide', light: 40, goal: 10, tolerance: 0.07, eddies: true,
-    nodes: [[150, 160], [400, 130], [650, 170], [260, 350], [540, 350]] }
+    nodes: [[150, 160], [400, 130], [650, 170], [260, 350], [540, 350]] },
+  { name: 'Level 3: Deep Pools', light: 40, goal: 10, tolerance: 0.07, eddies: true,
+    nodes: [[170, 150], [630, 150], [170, 340], [630, 340]] }
 ];
 
 function loadLevel(i) {
