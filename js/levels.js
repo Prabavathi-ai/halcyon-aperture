@@ -1,0 +1,14 @@
+const LEVELS = [
+  { name: 'Level 1: Sheltered Cove', light: 45, goal: 5, tolerance: 0.09, eddies: false,
+    nodes: [[260, 260], [540, 260]] },
+  { name: 'Level 2: Moon-Tide', light: 40, goal: 10, tolerance: 0.07, eddies: true,
+    nodes: [[150, 160], [400, 130], [650, 170], [260, 350], [540, 350]] }
+];
+
+function loadLevel(i) {
+  G.levelIndex = i;
+  G.level = LEVELS[i];
+  G.nodes = G.level.nodes.map(([x, y]) => ({ x, y, r: 55, target: 0.2 + Math.random() * 0.6 }));
+  G.resets.forEach(fn => fn());
+}
+loadLevel(0);
