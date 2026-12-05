@@ -4,7 +4,9 @@ const LEVELS = [
   { name: 'Level 2: Moon-Tide', light: 40, goal: 10, tolerance: 0.07, eddies: true,
     nodes: [[150, 160], [400, 130], [650, 170], [260, 350], [540, 350]] },
   { name: 'Level 3: Deep Pools', light: 40, goal: 10, tolerance: 0.07, eddies: true,
-    nodes: [[170, 150], [630, 150], [170, 340], [630, 340]] }
+    nodes: [[170, 150], [630, 150], [170, 340], [630, 340]] },
+  { name: 'Level 4: Drifting Rigs', light: 45, goal: 10, tolerance: 0.07, eddies: true, drift: true,
+    nodes: [[140, 220], [310, 260], [490, 220], [660, 260]] }
 ];
 
 function loadLevel(i) {
